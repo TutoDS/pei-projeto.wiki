@@ -12,7 +12,9 @@
 
 <br />
 
-<small><strong>Nota:</strong> 16.60</strong>
+<small><strong>Nota:</strong> 16.6</small>
+
+<small><strong>Repositório GitLab:</strong> <a href="https://gitlab.com/jdaniel.asousa/pei-project" target="_blank">GitLab - PEI Project</a></small>
 
 
 ## Conteúdo
